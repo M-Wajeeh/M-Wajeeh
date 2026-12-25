@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="105" viewBox="0 0 240 105" role="img" aria-label="GitHub"><style>
+text{font-family:"Space Grotesk",Arial,sans-serif}
+.mono{font-family:"JetBrains Mono",monospace}
+@keyframes drift{to{transform:rotate(360deg)}}
+@keyframes fade{to{opacity:.25}}
+@keyframes pulse{to{transform:translateY(-7px)}}
+@keyframes sweep{to{transform:translateX(180px)}}
+@keyframes levels{to{transform:scaleY(.42)}}
+@keyframes shift{to{transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="0" y="0" width="240" height="105" fill="#0b0c0e"/><text x="36" y="46" font-size="21" fill="#f3f3f1" class="mono" font-weight="400" text-anchor="start">GitHub ↗</text><path d="M0 84L240 84" stroke="#37393e"/></svg>
