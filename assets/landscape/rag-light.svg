@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="164" viewBox="0 0 388 164" fill="#1f2328" font-family="Arial, sans-serif">
+<rect x="1" y="1" width="386" height="162" rx="10" stroke="#d1d9e0" fill="none"/>
+<text x="20" y="39" fill="#0969da" font-size="20" font-weight="bold">RAG Insight Engine</text>
+<path d="M345 39l13 -13m-11 0h11v11" fill="none" stroke="#0969da" stroke-width="1.6"/>
+<g font-size="16"><text x="20" y="73">Compare retrieval methods and trace</text><text x="20" y="96">answers back to their sources.</text></g>
+<text x="20" y="135" fill="#59636e" font-size="14">ChromaDB   ·   Embeddings</text>
+</svg>

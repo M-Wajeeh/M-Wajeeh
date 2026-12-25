@@ -1,5 +1,20 @@
-<!-- Monochrome profile. Edit scripts/twin.cjs and run node scripts/twin.cjs. -->
+<!-- Regenerate the graphics with node scripts/landscape.cjs -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/landscape/header-dark.svg">
+  <img width="100%" src="./assets/landscape/header-light.svg" alt="AI engineering, Islamabad, PK. AI agents and ML pipelines. I build tools that search documents, cite sources and predict intent.">
+</picture>
+
+### Selected projects
 
 <p align="center">
-<img src="./assets/twin/profile.svg" alt="Wajeeh Ul Hassan, AI Engineer in Islamabad, Pakistan. I build AI agents, retrieval systems and machine learning pipelines." width="100%"><img src="./assets/twin/work.svg" alt="Current work in healthcare AI. Drafting insurance appeals from claim denials with an evidence check and human review." width="100%"><img src="./assets/twin/projects.svg" alt="Selected projects" width="100%"><a href="https://github.com/M-Wajeeh/RAG-Insight-Engine"><img src="./assets/twin/RAG-Insight-Engine.svg" alt="RAG Insight Engine. Compare retrievers and chunk sizes, then check the sources behind each generated answer." width="100%"></a><a href="https://github.com/M-Wajeeh/PurchasePulse-Real-Time-Intent-Prediction"><img src="./assets/twin/PurchasePulse-Real-Time-Intent-Prediction.svg" alt="PurchasePulse. Predict purchase intent and track experiments across model versions with MLflow." width="100%"></a><a href="https://github.com/M-Wajeeh/n8n-AI-Search-Assistant"><img src="./assets/twin/n8n-AI-Search-Assistant.svg" alt="Voice AI Research Assistant. Route spoken questions to a web search, weather lookup or database query." width="100%"></a><img src="./assets/twin/career.svg" alt="Experience. AI Engineer, healthcare automation. CESAI and SiberKoza Alpha internships. Vyrothon AI Hackathon, 1st among 580+ participants. BS Artificial Intelligence at NUML Islamabad." width="100%"><img src="./assets/twin/tools.svg" alt="Toolbox. RAG, LangChain, ChromaDB, n8n, PyTorch, XGBoost, OpenCV, scikit-learn, FastAPI, Docker, MLflow, DVC and AWS. Let’s connect." width="100%"><a href="https://m-wajeeh.dev"><img src="./assets/twin/Portfolio.svg" alt="Portfolio" width="25%"></a><a href="https://www.linkedin.com/in/hassanwajeeh"><img src="./assets/twin/LinkedIn.svg" alt="LinkedIn" width="25%"></a><a href="mailto:wajeeh9233@gmail.com"><img src="./assets/twin/Email.svg" alt="Email" width="25%"></a><a href="https://github.com/M-Wajeeh"><img src="./assets/twin/GitHub.svg" alt="GitHub" width="25%"></a>
+  <a href="https://github.com/M-Wajeeh/RAG-Insight-Engine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/landscape/rag-dark.svg"><img width="49%" src="./assets/landscape/rag-light.svg" alt="RAG Insight Engine. Compare retrieval methods and trace answers back to their sources. ChromaDB and embeddings."></picture></a>
+  <a href="https://github.com/M-Wajeeh/PurchasePulse-Real-Time-Intent-Prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/landscape/pulse-dark.svg"><img width="49%" src="./assets/landscape/pulse-light.svg" alt="PurchasePulse. Predict purchase intent and track model performance across runs with XGBoost, FastAPI and MLflow."></picture></a>
 </p>
+
+### Current work
+
+I’m building a tool that turns insurance claim denials into appeal drafts for review.
+
+---
+
+[Portfolio](https://m-wajeeh.dev) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/hassanwajeeh) &nbsp; / &nbsp; [Email](mailto:wajeeh9233@gmail.com)

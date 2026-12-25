@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="164" viewBox="0 0 388 164" fill="#f0f6fc" font-family="Arial, sans-serif">
+<rect x="1" y="1" width="386" height="162" rx="10" stroke="#3d444d" fill="none"/>
+<text x="20" y="39" fill="#58a6ff" font-size="20" font-weight="bold">PurchasePulse</text>
+<path d="M345 39l13 -13m-11 0h11v11" fill="none" stroke="#58a6ff" stroke-width="1.6"/>
+<g font-size="16"><text x="20" y="73">Predict purchase intent and track</text><text x="20" y="96">model performance across runs.</text></g>
+<text x="20" y="135" fill="#b5bec8" font-size="14">XGBoost   ·   FastAPI   ·   MLflow</text>
+</svg>
